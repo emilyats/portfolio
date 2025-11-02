@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+@theme {
+    --font-sans: 'Helvetica Neue', sans-serif;
+}
+
+* {
+    font-family: 'Helvetica Neue', sans-serif;
+}
